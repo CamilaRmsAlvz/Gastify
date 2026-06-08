@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="green_main">#639028</color>
+    <color name="green_light">#C7DFA7</color>
+    <color name="background_cream">#F6FFEB</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#1F1F1F</color>
+    <color name="text_gray">#6E6E6E</color>
+    <color name="colorPrimary">@color/green_main</color>
+    <color name="colorPrimaryVariant">@color/green_light</color>
+    <color name="green_secondary">#6B8E6B</color>
+
+
+
+</resources>
